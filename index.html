@@ -284,6 +284,14 @@ footer{background:var(--c-bark);padding:2.2rem var(--gutter);display:flex;flex-w
   .btn-primary,.btn-line{justify-content:center;width:100%}
 }
 </style>
+<style>
+:root{--c-cream:#faf9f5;--c-ivory:#f1efe8;--c-parchment:#e9e6dc;--c-forest:#244738;--c-espresso:#25382e;--c-txt:#202d26;--c-txt-mid:#45534a;--c-txt-soft:#626e64;--sec-py:clamp(3.8rem,8vw,7rem);--wrap:1120px}
+body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.85}
+body::after{display:none}#nav{background:rgba(250,249,245,.96);border-bottom:1px solid #e2e6dd}.nav-brand,.nav-btn,.btn-primary,.btn-line{font-family:inherit}.nav-btn{min-height:44px}
+#hero{background:radial-gradient(ellipse at 85% 15%,#dbe6d9 0%,transparent 48%),linear-gradient(125deg,#faf9f5,#e9eee3);min-height: min(760px, 100svh)}.hero-h1{font-size:clamp(2.45rem,6vw,5rem);letter-spacing:.015em}.hero-body{font-weight:400}.hero-price-note{font-size:.9rem}.hero-h1 mark::after{height:2px}.sec-title{letter-spacing:.02em}.sec-sub,.reason-desc,.worry-sub{font-weight:400}.sec-label{font-family:inherit;font-size:.72rem;letter-spacing:.22em}.reason-card,.worry-card,.forwho-item{box-shadow:none;border:1px solid #dfe4d9;border-radius:18px}.reason-card:hover,.worry-card:hover,.forwho-item:hover{box-shadow:0 8px 24px #24392c0b}.btn-primary,.btn-line,.btn-line-lg{box-shadow:none}.reveal{opacity:1;transform:none}.pricing-head{margin-bottom:2rem}.trial-banner,.plan-grid,.single-plan,.plan-conditions{max-width:900px;margin-inline:auto}.trial-banner{display:flex;align-items:center;justify-content:space-between;gap:1.25rem;background:#e7efe4;border:1px solid #d4e0d2;border-radius:22px;padding:clamp(1.25rem,4vw,2.25rem);margin-bottom:1.25rem}.trial-banner h3{font-size:clamp(1.2rem,3vw,1.55rem)}.trial-banner h3 small{font-size:.85rem;font-weight:500}.trial-banner p,.plan-desc{font-size:.92rem;color:#536359}.plan-kicker{display:block;font-size:.72rem;font-weight:700;letter-spacing:.18em;color:#52745d;margin-bottom:.4rem}.trial-action{text-align:right;flex-shrink:0}.trial-action strong{display:block;font-size:clamp(2rem,5vw,3rem);line-height:1.2;letter-spacing:-.05em;color:#244738}.trial-action strong small{font-size:1rem;letter-spacing:0}.plan-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;align-items:stretch}.plan-card{display:flex;flex-direction:column;background:white;border:1px solid #dce3d9;border-radius:22px;padding:clamp(1.25rem,3vw,2rem)}.plan-main{border:2px solid #244738}.plan-card h3{font-size:1.6rem;letter-spacing:.01em}.plan-desc{margin:.35rem 0 1.4rem}.plan-rows{flex:1}.plan-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;border-top:1px solid #e3e7df;padding:1rem 0}.plan-row strong{font-size:1rem}.plan-row small{display:block;font-size:.8rem;color:#627168}.plan-amount{font-size:clamp(1.7rem,3vw,2.15rem);font-weight:700;letter-spacing:-.045em;font-variant-numeric:tabular-nums;white-space:nowrap}.plan-amount small{display:inline;font-size:.85rem;letter-spacing:0;margin-left:.15em}.plan-link{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:.6rem 1rem;background:#244738;color:#fff;border-radius:12px;font-size:.9rem;font-weight:600;text-align:center;margin-top:.8rem}.plan-link:hover{background:#19382b}.plan-conditions{font-size:.86rem;color:#536359;margin-top:1rem}.single-plan{display:flex;justify-content:space-between;gap:1rem;background:white;border:1px solid #dce3d9;border-radius:14px;padding:1rem 1.25rem;margin-top:1.2rem}.single-plan span{font-weight:700;white-space:nowrap}.faq-q{min-height:52px}.hero-cta a{min-height:48px}section{scroll-margin-top:75px}
+@media(max-width:640px){.plan-grid{grid-template-columns:1fr}.trial-banner{align-items:flex-start;flex-direction:column;gap:.75rem}.trial-action{width:100%;text-align:left}.trial-action .plan-link{width:100%}.plan-card h3{font-size:1.45rem}.hero-inner{padding-top:6rem}.hero-scroll{display:none}.single-plan{font-size:.9rem}.wrap{padding-inline:1.15rem}.hero-price-note{display:block}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.hero-eyebrow,.hero-h1,.hero-body,.hero-cta,.hero-price-note{opacity:1}}
+</style>
 </head>
 <body>
 
@@ -324,7 +332,7 @@ footer{background:var(--c-bark);padding:2.2rem var(--gutter);display:flex;flex-w
       <a href="#cta" class="btn-primary"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>体験レッスンを申し込む</a>
       <a href="#cta" class="btn-line" target="_self"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>LINEで問い合わせる</a>
     </div>
-    <p class="hero-price-note">体験レッスン 60分 <strong>1,000円</strong>　・　入会金なし　・　教材費なし</p>
+    <p class="hero-price-note">体験60分 <strong>1,000円</strong> ／ 30分コース 1回3,000円（月2回）</p>
   </div>
   <div class="hero-scroll" aria-hidden="true"><span class="scroll-label">Scroll</span><div class="scroll-track"></div></div>
 </section>
@@ -427,46 +435,7 @@ footer{background:var(--c-bark);padding:2.2rem var(--gutter);display:flex;flex-w
 </section>
 
 <!-- PRICING -->
-<section id="pricing" aria-labelledby="h-pricing">
-  <div class="wrap">
-    <div class="pricing-head reveal">
-      <span class="sec-label">Pricing</span>
-      <h2 class="sec-title" id="h-pricing">料金プラン</h2>
-      <div class="rule center"></div>
-    </div>
-    <p class="pricing-note-top reveal">入会金なし・教材費なし・いつでも休会可能</p>
-
-    <div class="pricing-table reveal">
-      <div class="pt-row">
-        <div class="pt-plan">🎸 初回体験レッスン</div>
-        <div class="pt-times">60分 / 1回</div>
-        <div class="pt-price"><span class="pt-yen">¥</span>1,000<span>（税込）</span></div>
-      </div>
-      <div class="pt-row">
-        <div class="pt-plan">月1回プラン</div>
-        <div class="pt-times">60分 × 1回</div>
-        <div class="pt-price"><span class="pt-yen">¥</span>5,500<span>（税込）</span></div>
-      </div>
-      <div class="pt-row pt-featured">
-        <div class="pt-plan">月2回プラン <span class="pt-badge">人気No.1</span></div>
-        <div class="pt-times">60分 × 2回</div>
-        <div class="pt-price"><span class="pt-yen">¥</span>9,800<span>（税込）</span></div>
-      </div>
-      <div class="pt-row">
-        <div class="pt-plan">月4回プラン</div>
-        <div class="pt-times">60分 × 4回</div>
-        <div class="pt-price"><span class="pt-yen">¥</span>17,800<span>（税込）</span></div>
-      </div>
-      <div class="pt-row">
-        <div class="pt-plan">単発レッスン</div>
-        <div class="pt-times">60分 / 1回</div>
-        <div class="pt-price"><span class="pt-yen">¥</span>5,500<span>（税込）</span></div>
-      </div>
-    </div>
-
-    <p class="price-footer reveal">将来的にクレジットカード自動決済にも対応予定です。</p>
-  </div>
-</section>
+<section id="pricing" aria-labelledby="h-pricing"><div class="wrap"><div class="pricing-head"><span class="sec-label">Pricing</span><h2 class="sec-title" id="h-pricing">自分のペースで、<em>続けられる料金。</em></h2><p class="sec-sub">入会金・教材費なし。すべて税込のわかりやすい料金です。</p></div><div class="trial-banner"><div><span class="plan-kicker">FIRST LESSON</span><h3>初回体験レッスン <small>60分</small></h3><p>まずは気軽に、ギターの楽しさを体験。</p></div><div class="trial-action"><strong>1,000<small>円</small></strong><a href="#cta" class="plan-link">体験を予約する →</a></div></div><div class="plan-grid"><article class="plan-card "><div class="plan-kicker">LIGHT</div><h3>30分コース</h3><p class="plan-desc">短時間で気軽に。初めての方やお子さまにも。</p><div class="plan-rows"><div class="plan-row"><div><strong>月2回</strong><small>1回 3,000円</small></div><div class="plan-amount">6,000<small>円</small></div></div><div class="plan-row"><div><strong>月4回</strong><small>1回 2,750円</small></div><div class="plan-amount">11,000<small>円</small></div></div></div><a class="plan-link" href="#cta">このコースについて相談する <span aria-hidden="true">→</span></a></article><article class="plan-card plan-main"><div class="plan-kicker">STANDARD</div><h3>60分コース</h3><p class="plan-desc">好きな曲をじっくり練習したい方に。</p><div class="plan-rows"><div class="plan-row"><div><strong>月1回</strong><small>1回 5,000円</small></div><div class="plan-amount">5,000<small>円</small></div></div><div class="plan-row"><div><strong>月2回</strong><small>1回 4,500円</small></div><div class="plan-amount">9,000<small>円</small></div></div><div class="plan-row"><div><strong>月4回</strong><small>1回 4,000円</small></div><div class="plan-amount">16,000<small>円</small></div></div></div><a class="plan-link" href="#cta">このコースについて相談する <span aria-hidden="true">→</span></a></article></div><p class="plan-conditions">30分コースは交通費無料エリア（中川区・港区・熱田区）限定です。小学生以下はご相談ください。</p><div class="single-plan"><strong>単発レッスン（60分）</strong><span>5,000円 / 回</span></div><p class="price-footer">月額料金は税込。交通費は別途（無料エリアあり）。いつでも休会可能。<br>将来的にクレジットカード自動決済にも対応予定です。</p></div></section>
 
 <!-- PAYMENT -->
 <section id="payment" aria-label="お支払い方法">
